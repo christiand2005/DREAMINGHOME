@@ -1,0 +1,1736 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Tangerine:wght@400;700&display=swap');
+
+
+:root {
+    --cor-principal: #000000;
+    --cor-secundaria: #6e6e72;
+    --cor-terciaria: rgba(225, 227, 230, 0.267);
+    --cor-fundo: #fbfbfb;
+    --cor-fundo-claro: #e4e0e0;
+    --cor-texto-principal: #000000;
+    --cor-texto-secundario: #555;
+    --cor-destaque: #504f55;
+    --cor-destaque2: #615f5f;
+}
+
+* {
+    font-family: Noto Sans;
+    font-size: 16px;
+    line-height: 1.75;
+    /* margin: 0; */
+    padding: 0;
+    box-sizing: border-box;
+    /* list-style: none; */
+    text-decoration: none;
+    color: var(--cor-texto-principal);
+}
+
+body {
+    background: var(--cor-fundo);
+    background-color: #6e6e720e;
+
+}
+
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+
+/* SEÇÕES */
+main,
+header,
+section,
+footer {
+    max-width: 1400px;
+    margin: 0 auto;
+
+
+
+}
+
+
+section {
+    padding: 5rem 3.5rem;
+}
+
+
+h1 {
+    font-size: 4em;
+    line-height: 1.2;
+    margin: 20px 0;
+    color: var(--cor-texto-principal);
+    width: 700px;
+}
+
+h2 {
+    color: var(--cor-texto-principal);
+    font-size: 2rem;
+    margin-top: 20px;
+}
+
+h4 {
+    margin-bottom: 20px;
+}
+
+
+
+
+
+/* CABEÇALHO */
+.cabecalho {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 40px;
+    background: var(--cor-fundo);
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    height: 100px;
+    z-index: 1;
+
+}
+
+.logo {
+    width: 100px;
+    transition: transform 0.3s;
+
+}
+
+.logo:hover {
+    transform: scale(1.09);
+    border-radius: 25px;
+}
+
+.menu-navegacao {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+
+}
+
+.menu-navegacao a {
+    font-weight: 600;
+    font-size: 1.1rem;
+    font-family: Oswald;
+    padding: 10px 18px;
+    border-radius: 20px;
+    border: 2px solid transparent;
+    transition: 0.3s ease;
+    color: var(--cor-texto-principal);
+    background-color: var(--cor-principal);
+    color: var(--cor-fundo-claro)
+}
+
+.menu-navegacao a:hover {
+    background: var(--cor-destaque);
+    color: #fff;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    scale: 1.1;
+}
+
+.menu-navegacao .contato-topo {
+    background-color: var(--cor-fundo);
+    color: var(--cor-principal);
+    border: 1px solid var(--cor-principal);
+}
+
+
+
+
+
+/* BOTÃO VOLTAR AO TOPO */
+#btnTopo {
+    position: fixed;
+    margin-left: 1420px;
+    margin-top: 420px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background-color: #c4c4c40e;
+}
+
+.seta {
+    width: 40px;
+
+}
+
+.seta:hover {
+    width: 40px;
+    transition: all 0.3s ease;
+    scale: 1.1;
+}
+
+
+
+
+
+/* HOME */
+#home {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 40px;
+    background: var(--cor-fundo);
+
+}
+
+.caracteristica {
+    flex: 1 1 500px;
+    padding: 20px;
+    width: 700px;
+}
+
+.destaque {
+    font-size: 3.5rem;
+    font-family: Tangerine, cursive;
+    font-weight: 700;
+    color: var(--cor-destaque);
+    font-weight: bold;
+}
+
+
+.detalhes {
+    margin-top: 15px;
+    color: var(--cor-texto-secundario);
+    border-left: 3px solid rgb(88, 88, 88);
+    border-radius: 10px;
+    padding-left: 12px;
+    font-size: 18px;
+    width: 700px;
+
+}
+
+.img-casa img {
+    max-width: 800px;
+    width: 500px;
+    height: 330px;
+    border-radius: 15px;
+    box-shadow: 3px 5px 12px rgba(0, 0, 0, 0.87);
+    transition: transform 0.3s;
+
+}
+
+.img-casa img:hover {
+    transition: all 0.3s ease;
+    scale: 1.1;
+}
+
+/* BOTÃO */
+.btn {
+    background: var(--cor-principal);
+    padding: 15px 35px;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 25px;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+    display: inline-block;
+    text-align: center;
+    font-size: 1.3rem;
+    font-family: Kanit;
+}
+
+.btn:hover {
+    background: var(--cor-destaque);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    scale: 1.1;
+}
+
+
+
+
+
+
+
+/* imoveis */
+#imoveis {
+    background-color: var(--cor-terciaria);
+}
+
+.imoveis1 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+#imoveis img {
+    max-width: 800px;
+    width: 400px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    height: 230px;
+    border-radius: 15px 15px 0px 0px;
+
+
+}
+
+
+.h2 {
+    height: 100px;
+
+}
+
+.imoveis1 {
+    width: 1300px;
+}
+
+.imoveis1 p {
+    max-width: 800px;
+    color: var(--cor-texto-secundario);
+    font-size: 1.0rem;
+    padding: 2px;
+    margin-left: 15px;
+
+}
+
+.imoveis1 h3 {
+    color: var(--cor-texto-principal);
+    font-size: 1.1rem;
+    padding: 2px;
+    margin-left: 15px;
+    margin-top: 10px;
+
+}
+
+.imoveis1 h4 {
+    max-width: 800px;
+    color: var(--cor-texto-secundario);
+    font-size: 1.3rem;
+    padding: 2px;
+    margin-left: 15px;
+
+}
+
+
+.casas {
+    margin-top: 50px;
+    width: 400px;
+    border-radius: 15px;
+}
+
+.casas {
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 3px 8px rgba(31, 26, 26, 0.3);
+}
+
+
+.menu-navegacao-imoveis {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+.menu-navegacao-imoveis1 {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+.menu-navegacao-imoveis1 a {
+    font-weight: 600;
+    font-size: 1.1rem;
+    font-family: Oswald;
+    padding: 10px 18px;
+    border-radius: 20px;
+    border: 2px solid transparent;
+    transition: 0.3s ease;
+    color: var(--cor-texto-principal);
+    border: 1px solid var(--cor-destaque);
+}
+
+.menu-navegacao-imoveis1 a:hover {
+    background: var(--cor-destaque);
+    color: #fff;
+    box-shadow: 0 3px 8px rgba(31, 26, 26, 0.3);
+    transition: all 0.3s ease;
+    scale: 1.1;
+}
+
+.btn-imoveis {
+    background: var(--cor-principal);
+    padding: 15px 25px;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 8px;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+    display: inline-block;
+    text-align: center;
+    font-size: 1.3rem;
+    font-family: Kanit;
+}
+
+.btn-imoveis:hover {
+    background: var(--cor-terciaria);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    scale: 1.1;
+}
+
+.casas:hover {
+    transition: all 0.3s ease;
+    scale: 1.1;
+}
+
+
+
+/* imoveis */
+#imobiliaria {
+    background-color: var(--cor-fundo);
+    display: flex;
+    gap: 25px;
+    height: 700px;
+}
+
+#imobiliaria h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: var(--cor-texto-principal);
+
+}
+
+.imoveis2 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 25px;
+    justify-content: center;
+    width: 600px;
+    height: 400PX;
+}
+
+
+.imoveis2 p {
+    max-width: 800px;
+    color: #ccc9c9d0;
+    font-weight: bold;
+    font-size: 1.0rem;
+}
+
+.imoveis2 h3 {
+    color: var(--cor-fundo-claro);
+    font-size: 1.5rem;
+
+}
+
+.imoveis2 h4 {
+    color: var(--cor-destaque2);
+    margin-top: 70px;
+    margin-bottom: 30px;
+}
+
+
+.detalhes-imobiliaria {
+    width: auto;
+    border-radius: 15px;
+    padding: 15px 35px;
+    background-color: var(--cor-principal);
+    color: var(--cor-fundo-claro);
+    text-align: center;
+
+
+}
+
+
+.detalhes-imobiliaria {
+    box-shadow: 0 3px 8px rgba(31, 26, 26, 0.3);
+    height: 250px;
+}
+
+.img-imobiliaria {
+    width: 500px;
+    border-radius: 25px;
+}
+
+.img-imobiliaria img {
+    width: 600px;
+    border-radius: 25px;
+    box-shadow: 3px 5px 12px rgba(0, 0, 0, 0.87);
+    margin-left: 50px;
+}
+
+.img-imobiliaria img:hover {
+    transition: all 0.3s ease;
+    scale: 1.1;
+}
+
+
+
+
+
+/* ARTIGOS */
+#artigos {
+    background-color: var(--cor-fundo);
+}
+
+.artigos1 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+#artigos img {
+    max-width: 400px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    height: 230px;
+    border-radius: 15px 15px 0px 0px
+}
+
+
+
+#artigos h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: var(--cor-texto-principal);
+    display: flex;
+}
+
+
+.artigos1 p {
+    max-width: 800px;
+    color: var(--cor-texto-secundario);
+    font-size: 1.0rem;
+    padding: 8px;
+    margin-left: 15px;
+    margin-bottom: 10px;
+
+}
+
+.artigos1 h3 {
+    color: var(--cor-texto-principal);
+    font-size: 1.1rem;
+    padding: 2px;
+    margin-left: 15px;
+    margin-top: 10px;
+
+}
+
+.artigos1 h4 {
+    max-width: 800px;
+    color: var(--cor-texto-secundario);
+    font-size: 1.3rem;
+    padding: 2px;
+    margin-left: 15px;
+}
+
+
+
+
+
+
+/* CLIENTES */
+#clientes {
+    justify-content: center;
+    align-items: center;
+    background-color: var(--cor-terciaria);
+}
+
+#clientes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+
+}
+
+#clientes h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: var(--cor-texto-principalrincipal);
+}
+
+
+.clientes1 {
+    gap: 25px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.clientes1 p {
+    max-width: 800px;
+    color: var(--cor-texto-secundario);
+    font-size: 1.0rem;
+    padding: 2px;
+    margin-left: 15px;
+    display: flex;
+    flex-direction: row;
+}
+
+.clientes1 h3 {
+    color: var(--cor-texto-principal);
+    font-size: 1.1rem;
+    padding: 2px;
+    margin-left: 15px;
+    margin-top: 10px;
+}
+
+.clientes1 h4 {
+    max-width: 800px;
+    color: var(--cor-texto-secundario);
+    font-size: 1.3rem;
+    padding: 2px;
+    margin-left: 15px;
+}
+
+.feedback {
+    display: flex;
+}
+
+.comentário {
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 3px 8px rgba(31, 26, 26, 0.3);
+    width: 350px;
+    justify-content: center;
+    align-items: center;
+}
+
+.comentário p {
+    text-align: center;
+}
+
+.comentário:hover {
+    transition: all 0.3s ease;
+    scale: 1.1;
+}
+
+.estrelas img {
+    width: 20px;
+}
+
+.estrelas p {
+    width: 50px;
+}
+
+
+
+
+
+
+/* PERGUNTAS */
+#perguntas {
+    background-color: var(--cor-terciaria);
+    gap: 70px;
+}
+
+
+summary {
+    cursor: pointer;
+    font-size: 20px;
+}
+
+details {
+    padding: 1rem;
+}
+
+#perguntas p {
+    font-size: 18px;
+}
+
+.perguntas-respostas {
+    background-color: var(--cor-fundo);
+    height: auto;
+    padding: 30px;
+    gap: 50px;
+}
+
+
+
+
+
+/* SUGESTÃO */
+#sugestao {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background: var(--cor-fundo);
+    width: 1400px;
+}
+
+.btn-sugestao {
+    background: var(--cor-principal);
+    padding: 15px 25px;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 20px;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+    display: inline-block;
+    text-align: center;
+    font-size: 1.3rem;
+    font-family: Kanit;
+}
+
+.btn-sugestao:hover {
+    background: var(--cor-destaque);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+    scale: 1.1;
+}
+
+.img-casa-sugestao img {
+    max-width: 800px;
+    width: 500;
+    height: 380px;
+    border-radius: 15px;
+    box-shadow: 3px 5px 12px rgba(0, 0, 0, 0.87);
+    transition: transform 0.3s;
+
+}
+
+.img-casa-sugestao img:hover {
+    transition: all 0.3s ease;
+    scale: 1.1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ESTILO DA SESSÃO CONTATO */
+#contato {
+    display: flex;
+    flex-direction: row;
+    background-color: var(--cor-terciaria);
+}
+
+.contato-mensagem {
+    width: 500px;
+    padding: 20px;
+    border-radius: 25px;
+    color: var(--cor-fundo-claro)
+}
+
+.contato-mensagem input,
+.contato-mensagem textarea {
+    margin: 10px 0;
+    width: 420px;
+    height: 30px;
+    padding: 5px;
+}
+
+.contato-mensagem textarea {
+    height: 90px;
+    resize: none;
+}
+
+.contato-mensagem input[type="submit"] {
+    margin: 0 auto;
+    height: auto;
+    background: var(--cor-principal);
+    color: var(--cor-white);
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: 20px;
+    width: 200px;
+    color: var(--cor-fundo-claro)
+}
+
+.contato-mensagem input[type="submit"]:hover {
+    background: var(--cor-destaque);
+    scale: 1.1;
+    color: var(--cor-fundo-claro)
+}
+
+
+.mensagem-imagem {
+    display: flex;
+    gap: 50px;
+
+}
+
+.contato-imagem img {
+    width: 700px;
+    border-radius: 35px;
+    box-shadow: 3px 5px 12px rgba(0, 0, 0, 0.87);
+}
+
+.contato-imagem img:hover {
+    transition: all 0.3s ease;
+    scale: 1.1;
+}
+
+
+
+/* RODAPÉ */
+#rodape {
+    display: flex;
+
+    align-items: center;
+    background-color: var(--cor-principal);
+    gap: 20px;
+    height: 100px;
+    color: var(--cor-fundo-claro);
+    margin-top: 25px;
+    padding: 5rem 5rem;
+}
+
+#rodape p {
+    color: #b9b9b9;
+}
+
+#rodape a {
+    font-family: Tangerine;
+    font-size: 2.1rem;
+    color: var(--cor-fundo-claro)
+}
+
+
+
+@media (max-width: 540px) {
+
+    main,
+    header,
+    section,
+    footer {
+        max-width: 540px;
+
+    }
+
+    .logo {
+        width: 100px;
+
+    }
+
+    .cabecalho {
+        width: 540;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    #home,
+    #imoveis,
+    #clientes,
+    #artigos,
+    #perguntas,
+    #contato {
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        width: 400px;
+
+    }
+
+    /* #imoveis{
+        margin-left: 0;
+        margin-right: 0;
+    } */
+    #imobiliaria {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-left: 0;
+    }
+
+    #sugestao {
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+        text-align: center;
+        width: 250px;
+    }
+
+    h2 {
+        font-size: 1.2rem;
+        text-align: center;
+        width: 360px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    h3 {
+        font-size: 1.2rem;
+    }
+
+    h4 {
+        font-size: 0.5rem;
+        text-align: center;
+        width: 280px;
+    }
+
+    .menu-navegacao {
+        display: none;
+    }
+  
+
+    .mensagem-imagem {
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        width: 250px;
+    }
+
+    #imobiliaria {
+        width: auto;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+
+    }
+
+    #imobiliaria h4 {
+        font-size: 1.1rem;
+    }
+
+    .detalhes-imobiliaria {
+        max-height: 250px;
+        width: 200px;
+        margin-top: 50px;
+        margin-left: 100;
+
+
+    }
+
+    .detalhes-imobiliaria h3 {
+        font-size: 1.2rem;
+
+    }
+
+   
+    .detalhes-imobiliaria p {
+        font-size: 1.1rem;
+        gap: 20px 15px;
+
+    }
+
+    .img-imobiliaria img {
+        width: 400px;
+        gap: 25px;
+        height: auto;
+        margin-top: 500px;
+
+    }
+
+    .imoveis2 {
+        margin-bottom: 100px;
+    }
+
+    .imoveis2 {
+        height: 900px;
+        width: 200px;
+    }
+
+    .imoveis2 h4 {
+        margin-top: 200px;
+        margin-bottom: 25px;
+    }
+
+    .detalhes {
+        width: 200px;
+        font-size: 0.8rem;
+    }
+
+    .caracteristica {
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        width: 300px;
+    }
+
+    .contato-imagem img {
+        width: 400px;
+    }
+
+    .img-casa-sugestao img {
+        width: 350px;
+        height: auto;
+    }
+
+    .clientes1 {
+        margin-top: 100px;
+    }
+
+    .img-casa img {
+        width: 300px;
+        height: auto;
+    }
+
+    .menu-navegacao-imoveis1 {
+        display: flex;
+        flex-direction: column;
+
+    }
+
+    .casas {
+        /* display: flex;
+        justify-content: center;
+        align-items: center; */
+        width: 300px;
+
+    }
+
+    .h2 h2 {
+        width: 300px;
+    }
+
+    .casas h4 {
+
+        width: 200px;
+
+    }
+
+    #imoveis img {
+        width: 300px;
+        height: auto;
+    }
+
+
+    .imoveis1 {
+        width: 300px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #rodape p {
+        font-size: 0.8rem;
+    }
+
+    #rodape {
+        height: 200px;
+
+    }
+
+    #perguntas {
+        width: 400px;
+    }
+
+    #sugestao {
+        display: flex;
+        flex-direction: column;
+        width: 400px;
+    }
+
+
+
+    #clientes {
+        width: 470px;
+
+    }
+
+}
+
+@media (min-width: 541px) and (max-width: 960px) {
+
+    main,
+    header,
+    section,
+    footer {
+        max-width: 960px;
+    }
+
+    .logo {
+        width: 120px;
+        margin-right: 50px;
+
+    }
+
+    .cabecalho {
+        height: 150px;
+        width: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+
+
+    #sugestao {
+        display: flex;
+        flex-direction: column;
+        width: 800px;
+
+    }
+
+    h1 {
+        font-size: 1.8rem;
+        text-align: center;
+        width: 250px;
+    }
+
+    h2 {
+        font-size: 1.2rem;
+        text-align: center;
+        width: auto;
+        justify-content: center;
+        align-items: center;
+    }
+
+    h3 {
+        font-size: 1.2rem;
+    }
+
+    h4 {
+        font-size: 0.5rem;
+        text-align: center;
+        width: 280px;
+    }
+
+    .menu-navegacao {
+        display: flex;
+        flex-wrap: wrap;
+        width: 350px;
+        justify-content: space-between;
+
+    }
+
+    .menu-navegacao a {
+        width: 25px;
+        padding: 8px;
+        margin-left: 0;
+    }
+
+    .mensagem-imagem {
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        width: 250px;
+    }
+
+    #imobiliaria {
+        width: 800px;
+        height: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+
+    }
+
+    #imobiliaria h4 {
+        margin-top: 150px;
+        font-size: 1.0rem;
+
+    }
+
+    .detalhes-imobiliaria {
+        display: flex;
+        flex-direction: column;
+        max-height: 550px;
+        height: 240px;
+        width: 170px;
+        padding: 0;
+        gap: 0px 10px;
+        margin-top: 10px;
+        margin-bottom: 50´x;
+
+    }
+
+
+    .detalhes-imobiliaria h3 {
+        font-size: 1.2rem;
+
+    }
+
+    .imoveis2 h2 {
+        width: 600px;
+        font-size: 1.0rem;
+
+    }
+
+    .imoveis2 h4 {
+        width: 700px;
+        font-size: 0.8rem;
+
+    }
+
+    .detalhes-imobiliaria p {
+        font-size: 0.9rem;
+        gap: 20px 15px;
+
+    }
+
+    .img-imobiliaria img {
+        width: 500px;
+        gap: 25px;
+        height: auto;
+        /* margin-top: 180px; */
+        margin: 180px auto;
+
+
+
+    }
+
+
+    .imoveis2 {
+        width: 800px;
+    }
+
+    .detalhes {
+        width: 200px;
+        font-size: 0.8rem;
+    }
+
+    #home {
+        display: flex;
+        justify-content: center;
+        text-align: center;
+    }
+
+    #home .caracteristica {
+        width: 200px;
+    }
+
+    .img-casa img {
+        width: 600px;
+        height: auto;
+    }
+
+
+    #imoveis {
+        width: 800px;
+        height: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+
+
+    }
+
+    #imoveis img {
+        width: 500px;
+        height: auto;
+    }
+
+    #imoveis .casas {
+        width: 500px;
+        font-size: 2.0rem;
+    }
+
+    #imoveis .casas h4 {
+
+        font-size: 1.9rem;
+    }
+
+    #imoveis .casas h3 {
+
+        font-size: 1.5rem;
+    }
+
+    #imoveis .casas p {
+
+        font-size: 1.5rem;
+    }
+
+    #imoveis h2 {
+        font-size: 2.1rem;
+        width: 600px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    #clientes {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .clientes1 {
+        width: 800px;
+        margin-top: 100px;
+    }
+
+    .comentário {
+        width: 300px;
+        height: 250px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+    #artigos {
+        width: 800px;
+    }
+
+    .artigos1 {
+        width: 700px;
+        gap: 10px;
+    }
+
+
+    .artigos1 .casa img {
+        width: 500px;
+        height: auto;
+    }
+
+
+
+    #artigos img {
+        width: 500px;
+        height: auto;
+    }
+
+    #artigos .casas {
+        width: 400px;
+        font-size: 2.0rem;
+    }
+
+    #artigos .casas h4 {
+
+        font-size: 1.9rem;
+    }
+
+    #artigos .casas h3 {
+
+        font-size: 1.5rem;
+    }
+
+    #artigos .casas p {
+
+        font-size: 1.5rem;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .caracteristica h1 {
+        width: 700px;
+    }
+
+    .detalhes {
+        width: 700px;
+        font-size: 1.1rem;
+    }
+
+    .img-casa-sugestao img {
+        width: 600px;
+        height: auto;
+    }
+
+
+
+
+
+    .menu-navegacao-imoveis1 {
+        display: flex;
+        align-items: center;
+
+    }
+
+    #contato {
+        display: flex;
+        justify-content: center;
+        text-align: center;
+
+    }
+
+    .contato-imagem img {
+        width: 600px;
+    }
+
+    .contato-mensagem h2 {
+        font-size: 1.9rem;
+    }
+
+
+    .imoveis1 {
+        width: 500px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #rodape p {
+        font-size: 0.8rem;
+    }
+
+}
+
+@media (min-width: 961px) and (max-width: 1320px) {
+
+    main,
+    header,
+    section,
+    footer {
+        max-width: 1320px;
+    }
+
+    .logo {
+        width: 120px;
+        margin-right: 50px;
+
+    }
+
+    .cabecalho {
+        height: 200px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+
+
+
+    h1 {
+        font-size: 1.8rem;
+        text-align: center;
+        width: 250px;
+    }
+
+    h2 {
+        font-size: 2.2rem;
+        text-align: center;
+        width: 600px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    h3 {
+        font-size: 1.2rem;
+    }
+
+    h4 {
+        font-size: 1.1rem;
+        text-align: center;
+        width: 200px;
+    }
+
+    .menu-navegacao {
+        display: flex;
+        flex-wrap: wrap;
+        width: auto;
+        justify-content: space-around;
+        align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 1;
+
+    }
+
+    .menu-navegacao a {
+        width: 500px;
+        padding: 8px;
+        margin-left: 0;
+    }
+
+
+
+
+
+
+
+    #home {
+        max-width: 1320px;
+        display: flex;
+        flex-direction: row;
+       
+    }
+    .detalhes{
+        width: 400PX;
+    }
+
+
+
+    #imobiliaria {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 800px;
+        text-align: center;
+
+    }
+
+    .detalhes-imobiliaria {
+        width: auto;
+        max-width: 320px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .detalhes-imobiliaria h3 {
+        font-size: 1.1rem;
+
+    }
+
+    .detalhes-imobiliaria p {
+        font-size: 1rem;
+
+        line-height: 1.4;
+    }
+
+
+    .img-imobiliaria img {
+        width: 400PX;
+        max-width: 550px;
+        height: auto;
+        border-radius: 10px;
+        margin: 0 auto;
+        display: block;
+    }
+
+    .imoveis2 {
+        display: flex;
+        width: 600px;
+    }
+    .imoveis2 H4 {
+        display: flex;
+        width: 600px;
+    }
+
+
+    #imoveis {
+        height: auto;
+        margin-bottom: 100px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+        text-align: center;
+        padding: 0 16px;
+        box-sizing: border-box;
+    }
+
+    #imoveis img {
+        width: 300px;
+        height: 500PX;
+        border-radius: 10px;
+        display: block;
+    }
+
+    #imoveis .casas {
+        width: 300PX;
+        max-width: 320px;
+        height: 400PX;
+        box-sizing: border-box;
+        margin: 0 auto;
+    }
+
+    #imoveis h2 {
+        font-size: 1.6rem;
+        margin: 16px 0 24px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+    #clientes {
+        max-width: 1320px;
+
+    }
+
+    .comentário {
+        width: 300px;
+        height: 250px;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+    #perguntas {
+        max-width: 1320px;
+
+    }
+#artigos {  
+  width: 100%;  
+  max-width: 1320px;  
+  margin: 0 auto;  
+  display: flex;  
+  flex-direction: column;  
+  gap: 20px;  
+  padding: 24px 16px;  
+  box-sizing: border-box;  
+}  
+
+
+#artigos  h2 {  
+  font-size: 1.1rem;  
+  margin: 0 0 8px 0;  
+  width: 100%;  
+}  
+
+#artigos .cards {  
+  display: flex;  
+  flex-wrap: wrap;  
+  gap: 16px;  
+  justify-content: center;  
+}  
+
+
+#artigos .casas {  
+  width: auto;  
+  max-width: 400px;        
+  box-sizing: border-box;  
+  background: transparent;
+  border-radius: 8px;  
+  display: flex;  
+  flex-direction: column;  
+  gap: 10px;  
+  align-items: flex-start;  
+}  
+
+
+#artigos .casas img {  
+  width: 400px;  
+  height: 250px;  
+  border-radius: 6px;  
+
+}  
+ 
+#artigos .casas h4 {     
+  font-size: 1rem;  
+
+}  
+
+#artigos .casas h3 {      
+  font-size: 1.1rem;  
+ 
+}  
+
+
+#artigos .casas p {  
+
+  margin: 0;  
+  color: #444;  
+  line-height: 1.4;  
+}  
+
+ 
+
+
+
+
+
+
+
+
+
+
+    #sugestao {
+        display: flex;
+        margin-left: 0;
+        max-width: 1320px;
+      
+    }
+
+   .caracteristica{
+        max-width: 400px;
+    }
+    #sugestao .caracteristica h1 {
+        width: 500px;
+    }
+    #sugestao .detalhes {
+        width: 500px;
+    }
+
+
+
+    .img-casa-sugestao img {
+        width: 400px;
+        height: auto;
+        margin-left: 150px;
+    }
+
+
+
+
+
+    .menu-navegacao-imoveis1 {
+        display: flex;
+        align-items: center;
+
+    }
+
+    #contato {
+        max-width:  1320px;
+        display: flex;
+        flex-direction: row;
+    }
+
+    .contato-imagem img {
+        width: 500px;
+    }
+
+    .contato-mensagem h2 {
+        font-size: 1.9rem;
+    }
+
+
+
+
+    #rodape p {
+        font-size: 0.8rem;
+    }
+
+
+}
